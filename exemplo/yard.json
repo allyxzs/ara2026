@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "Lane A1",
+      "cycle_s": 95,
+      "queue_containers": 42,
+      "agv_count": 6,
+      "battery_pct": 88
+    },
+    {
+      "name": "Lane A2",
+      "cycle_s": 110,
+      "queue_containers": 67,
+      "agv_count": 4,
+      "battery_pct": 61
+    },
+    {
+      "name": "Lane B1",
+      "cycle_s": 80,
+      "queue_containers": 25,
+      "agv_count": 8,
+      "battery_pct": 93
+    },
+    {
+      "name": "Lane B2",
+      "cycle_s": 130,
+      "queue_containers": 90,
+      "agv_count": 3,
+      "battery_pct": 38
+    },
+    {
+      "name": "Lane C1",
+      "cycle_s": 100,
+      "queue_containers": 51,
+      "agv_count": 5,
+      "battery_pct": 74
+    }
+  ]
+}
